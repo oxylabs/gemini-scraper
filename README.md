@@ -1,6 +1,6 @@
 # Gemini Scraper
 
-[![Oxylabs promo code](https://github.com/oxylabs/gemini-scraper/blob/main/5-Gemini-Scraper.png)](https://oxylabs.io/products/scraper-api/serp/gemini/?utm_content=oxylabs-scraper-gemini&groupid=877)
+[![Oxylabs promo code](https://github.com/oxylabs/gemini-scraper/blob/main/5-Gemini-Scraper.png)](https://oxylabs.io/products/scraper-api/serp/gemini/?utm_source=github&utm_medium=referral&utm_content=gemini-scraper&utm_campaign=banner&groupid=877)
 
 <p align="left">
   <a href="https://dashboard.oxylabs.io"><img src="https://img.shields.io/badge/%F0%9F%9A%80_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
@@ -10,7 +10,7 @@
   <a href="https://www.youtube.com/@oxylabs"><img src="https://img.shields.io/badge/%E2%96%B6%EF%B8%8F_YouTube-FF0000?style=for-the-badge" alt="YouTube"></a>
 </p>
 
-This repository is a technical, developer-focused reference for the [**Google Gemini**](https://oxylabs.io/products/scraper-api/serp/gemini) API target available through the Oxylabs [Web Scraper API](https://oxylabs.io/products/scraper-api/webs). It explains what the target does, how requests and responses are shaped, and how the Google AI Gemini target differs from other LLM and AI scraper targets.
+This repository is a technical, developer-focused reference for the [**Google Gemini**](https://oxylabs.io/products/scraper-api/serp/gemini?utm_source=github&utm_medium=referral&utm_content=gemini-scraper&groupid=877) API target available through the Oxylabs [Web Scraper API](https://oxylabs.io/products/scraper-api/webs?utm_source=github&utm_medium=referral&utm_content=gemini-scraper&groupid=877). It explains what the target does, how requests and responses are shaped, and how the Google AI Gemini target differs from other LLM and AI scraper targets.
 
 The `gemini` source lets you submit a prompt to **Gemini Google** and receive a parsed, structured response – including plain text and Markdown answers, plus source citations. It is intended as a single reference point you can link from other repos, docs, and discussions when working with Gemini data.
 
@@ -170,7 +170,7 @@ All LLM targets share the same top-level `job` and `results[]` envelope. The fie
 - **Desktop vs mobile** the composition of the response may vary depending on whether the query was made from a desktop or mobile device.
 - **The `citations` field is conditional** and is returned only when citations are present in Gemini's response.
 
-[![Oxylabs promo code](https://github.com/oxylabs/gemini-scraper/blob/main/Github%20repositories%20banner%20v1%402x.png)](https://oxylabs.io/web-api-early-access?utm_source=github&utm_medium=referral&utm_content=web_api_waitinglist&groupid=877)
+[![Oxylabs promo code](https://github.com/oxylabs/gemini-scraper/blob/main/Github%20repositories%20banner%20v1%402x.png)](https://oxylabs.io/web-api-early-access?utm_source=github&utm_medium=referral&utm_content=gemini-scraper&utm_campaign=banner&groupid=877)
 
 ## Related Oxylabs LLM and AI scrapers
 
