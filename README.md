@@ -4,7 +4,7 @@
 
 <p align="left">
   <a href="https://dashboard.oxylabs.io"><img src="https://img.shields.io/badge/%F0%9F%9A%80_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
-  <a href="https://developers.oxylabs.io/products/web-api"><img src="https://img.shields.io/badge/%F0%9F%93%9A_Documentation-4A90E2?style=for-the-badge" alt="Documentation"></a>
+  <a href="https://developers.oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=gemini-scraper&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/%F0%9F%93%9A_Documentation-4A90E2?style=for-the-badge" alt="Documentation"></a>
   <a href="https://dashboard.oxylabs.io"><img src="https://img.shields.io/badge/%F0%9F%93%8A_Dashboard-2EA44F?style=for-the-badge" alt="Dashboard"></a>
   <a href="https://discord.gg/Pds3gBmKMH"><img src="https://img.shields.io/badge/%F0%9F%92%AC_Discord-5865F2?style=for-the-badge" alt="Discord"></a>
   <a href="https://www.youtube.com/@oxylabs"><img src="https://img.shields.io/badge/%E2%96%B6%EF%B8%8F_YouTube-FF0000?style=for-the-badge" alt="YouTube"></a>
@@ -18,7 +18,7 @@ The `gemini` source lets you submit a prompt to **Gemini Google** and receive a 
 
 Google Gemini is Google's conversational AI assistant. Like other large language models, it takes a natural-language prompt and returns a generated answer, and it can reference external sources in its responses.
 
-The Oxylabs Gemini target wraps this interaction behind a single API call. Instead of returning raw HTML that you would have to render and parse yourself, the `gemini` source can return a structured JSON object containing the prompt, the plain-text answer, the same answer in Markdown, and any source citations Gemini included. JavaScript rendering, proxy rotation, and server-side defense handling are managed by the API, so you provide a prompt and credentials rather than maintaining browsers and proxies. Check out our [Web Scraper API documentation](https://developers.oxylabs.io/products/web-scraper-api/features) for in-depth knowledge about each feature.
+The Oxylabs Gemini target wraps this interaction behind a single API call. Instead of returning raw HTML that you would have to render and parse yourself, the `gemini` source can return a structured JSON object containing the prompt, the plain-text answer, the same answer in Markdown, and any source citations Gemini included. JavaScript rendering, proxy rotation, and server-side defense handling are managed by the API, so you provide a prompt and credentials rather than maintaining browsers and proxies. Check out our [Web Scraper API documentation](https://developers.oxylabs.io/products/web-scraper-api/features?utm_source=github&utm_medium=referral&utm_content=gemini-scraper&groupid=877) for in-depth knowledge about each feature.
 
 ## How it works
 
@@ -54,9 +54,9 @@ response = requests.request(
 pprint(response.json())
 ```
 
-The documentation also provides equivalent examples for cURL, Node.js, PHP, Go, C#, Java, and a plain URL/JSON payload. Find them in the [Gemini documentation](https://developers.oxylabs.io/api-targets/llms-and-ai/gemini).
+The documentation also provides equivalent examples for cURL, Node.js, PHP, Go, C#, Java, and a plain URL/JSON payload. Find them in the [Gemini documentation](https://developers.oxylabs.io/api-targets/llms-and-ai/gemini?utm_source=github&utm_medium=referral&utm_content=gemini-scraper&groupid=877).
 
-Submitting a job with [Push-Pull](https://developers.oxylabs.io/products/web-scraper-api/integration-methods/push-pull) integration (including [batch queries](https://developers.oxylabs.io/products/web-scraper-api/integration-methods/push-pull#batch-query)) method returns the job ID immediately – not the result. Once the job status is done, retrieve the parsed response. See Integration method on the [LLMs and AI](https://developers.oxylabs.io/api-targets/llms-and-ai#integration-method) page for the full submit-and-retrieve flow.
+Submitting a job with [Push-Pull](https://developers.oxylabs.io/products/web-scraper-api/integration-methods/push-pull?utm_source=github&utm_medium=referral&utm_content=gemini-scraper&groupid=877) integration (including [batch queries](https://developers.oxylabs.io/products/web-scraper-api/integration-methods/push-pull?utm_source=github&utm_medium=referral&utm_content=gemini-scraper&groupid=877#batch-query)) method returns the job ID immediately – not the result. Once the job status is done, retrieve the parsed response. See Integration method on the [LLMs and AI](https://developers.oxylabs.io/api-targets/llms-and-ai?utm_source=github&utm_medium=referral&utm_content=gemini-scraper&groupid=877#integration-method) page for the full submit-and-retrieve flow.
 
 ## Request parameters
 
@@ -101,7 +101,7 @@ The table below is a side-by-side specification reference, not a ranking. Which 
 | Model identifier in output | –                                                            | `llm_model`                                                      |
 | Integration methods        | Push-Pull                          | Push-Pull                              |
 
-Compared with other LLM and AI targets, the practical distinctions are in the per-target `content` schema (field names and the extra data each returns) and in target-specific limits and parameters. For more information on LLM scraping targets, refer to our [documentation](https://developers.oxylabs.io/api-targets/llms-and-ai).
+Compared with other LLM and AI targets, the practical distinctions are in the per-target `content` schema (field names and the extra data each returns) and in target-specific limits and parameters. For more information on LLM scraping targets, refer to our [documentation](https://developers.oxylabs.io/api-targets/llms-and-ai?utm_source=github&utm_medium=referral&utm_content=gemini-scraper&groupid=877).
 
 ## Output samples
 
@@ -181,7 +181,7 @@ Gemini is part of a family of LLM and AI targets. If you are researching AI scra
 
 ## Learn more
 
-For the full parameter list, all language examples, and additional details, see the official [Gemini documentation](https://developers.oxylabs.io/api-targets/llms-and-ai/gemini).
+For the full parameter list, all language examples, and additional details, see the official [Gemini documentation](https://developers.oxylabs.io/api-targets/llms-and-ai/gemini?utm_source=github&utm_medium=referral&utm_content=gemini-scraper&groupid=877).
 
 ## Contact us
 
