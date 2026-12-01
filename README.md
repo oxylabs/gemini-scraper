@@ -25,7 +25,7 @@ The Oxylabs Gemini target wraps this interaction behind a single API call. Inste
 Submit a prompt together with valid Web Scraper API credentials, then make a POST request to the `/v1/queries` endpoint. The example below uses the synchronous Push-Pull integration method.
 
 > [!TIP]
-> Get a free trial of Oxylabs **Web Scraper API** by registering on the [Dashboard](https://dashboard.oxylabs.io/en/registration).
+> To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
 
 ### Request sample (Python)
 
