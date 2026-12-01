@@ -177,7 +177,6 @@ All LLM targets share the same top-level `job` and `results[]` envelope. The fie
 Gemini is part of a family of LLM and AI targets. If you are researching AI scrapers more broadly, these related repositories use the same Web Scraper API patterns:
 
 - [ChatGPT Scraper](https://github.com/oxylabs/chatgpt-scraper) – send prompts to ChatGPT and collect responses plus structured metadata.
-- [Perplexity Scraper](https://github.com/oxylabs/perplexity-scraper) – send prompts to Perplexity and collect AI-generated answers and structured metadata.
 
 ## Learn more
 
