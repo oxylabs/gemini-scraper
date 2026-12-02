@@ -182,4 +182,4 @@ For the full parameter list, all language examples, and additional details, see 
 
 ## Contact us
 
-If you have questions or need support, reach out at <support@oxylabs.io>, or via live chat in the [Oxylabs Dashboard](https://dashboard.oxylabs.io/en/). For enterprise inquiries, contact your dedicated account manager.
+If you have questions or need support, reach out at <support@oxylabs.io>, or via live chat in the [Oxylabs Dashboard](https://dashboard.oxylabs.io/en/?utm_source=github&utm_medium=referral&utm_content=gemini-scraper&groupid=877). For enterprise inquiries, contact your dedicated account manager.
