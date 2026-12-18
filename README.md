@@ -26,6 +26,7 @@ The Gemini scraper lets you send a question to Google Gemini and receive structu
 - [Notes and limitations](#notes-and-limitations)
 - [Practical use cases](#practical-use-cases)
 - [FAQ](#faq)
+- [Contact us](#contact-us)
 
 ## What is Google Gemini?
 
