@@ -1,7 +1,5 @@
 {
-        "source": "gemini",
-        "prompt": "best supplements for better sleep",
-        "parse": true,
-        "geo_location": "United States",
-        "callback_url": "https://your-server.com/oxylabs-callback"
+  "query": "best noise cancelling headphones in 2026, with links to reviews, photos and YouTube video reviews",
+  "location": "US",
+  "output": ["json"]
 }
