@@ -16,6 +16,7 @@ The Gemini scraper lets you send a question to Google Gemini and receive structu
 
 - [What is Google Gemini?](#what-is-google-gemini)
 - [How it works](#how-it-works)
+- [Request parameters](#request-parameters)
 - [Key Gemini scraper features](#key-gemini-scraper-features)
 - [Google Gemini vs ChatGPT: how the scrapers differ](#google-gemini-vs-chatgpt-how-the-scrapers-differ)
 - [Output samples](#output-samples)
@@ -24,8 +25,11 @@ The Gemini scraper lets you send a question to Google Gemini and receive structu
 - [Batch and delivery](#batch-and-delivery)
 - [Use with AI agents](#use-with-ai-agents)
 - [Notes and limitations](#notes-and-limitations)
+- [Related Oxylabs LLM and AI scrapers](#related-oxylabs-llm-and-ai-scrapers)
 - [Practical use cases](#practical-use-cases)
+- [Why choose Oxylabs?](#why-choose-oxylabs)
 - [FAQ](#faq)
+- [Learn more](#learn-more)
 - [Contact us](#contact-us)
 
 ## What is Google Gemini?
